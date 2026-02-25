@@ -1,0 +1,1583 @@
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 09:42:43 UTC 2026
+Cpu Load Situation :
+ 09:42:43 up 57 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         370         336           2         365         543
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 11:38:45 UTC 2026
+Cpu Load Situation :
+ 11:38:45 up  2:53,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         342         360           2         369         572
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 11:45:25 UTC 2026
+Cpu Load Situation :
+ 11:45:25 up  3:00,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         339         363           2         369         575
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 11:47:53 UTC 2026
+Cpu Load Situation :
+ 11:47:53 up  3:02,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         339         363           2         369         574
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 12:02:01 UTC 2026
+Cpu Load Situation :
+ 12:02:01 up  3:16,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         352         349           2         369         561
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 12:03:01 UTC 2026
+Cpu Load Situation :
+ 12:03:01 up  3:17,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         352         349           2         369         561
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 12:04:01 UTC 2026
+Cpu Load Situation :
+ 12:04:01 up  3:18,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         352         349           2         369         561
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Tue Feb 17 12:05:01 UTC 2026
+Cpu Load Situation :
+ 12:05:01 up  3:19,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         345         356           2         369         568
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  26% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:15:02 UTC 2026
+Cpu Load Situation :
+ 09:15:02 up 0 min,  1 user,  load average: 1.00, 0.32, 0.11
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         353         381           2         336         561
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:16:01 UTC 2026
+Cpu Load Situation :
+ 09:16:01 up 1 min,  1 user,  load average: 0.36, 0.26, 0.10
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         353         381           2         336         560
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:17:01 UTC 2026
+Cpu Load Situation :
+ 09:17:01 up 2 min,  1 user,  load average: 0.13, 0.21, 0.09
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         353         381           2         336         560
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:18:01 UTC 2026
+Cpu Load Situation :
+ 09:18:01 up 3 min,  1 user,  load average: 0.05, 0.17, 0.08
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         353         381           2         336         560
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:19:01 UTC 2026
+Cpu Load Situation :
+ 09:19:01 up 4 min,  1 user,  load average: 0.02, 0.14, 0.08
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         353         381           2         336         560
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:20:01 UTC 2026
+Cpu Load Situation :
+ 09:20:01 up 5 min,  1 user,  load average: 0.00, 0.11, 0.07
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         348         381           2         342         566
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:21:02 UTC 2026
+Cpu Load Situation :
+ 09:21:02 up 6 min,  1 user,  load average: 0.00, 0.09, 0.07
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         348         381           2         342         566
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:22:01 UTC 2026
+Cpu Load Situation :
+ 09:22:01 up 7 min,  1 user,  load average: 0.00, 0.07, 0.06
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         348         381           2         342         566
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:23:01 UTC 2026
+Cpu Load Situation :
+ 09:23:01 up 8 min,  1 user,  load average: 0.00, 0.05, 0.05
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         348         380           2         342         565
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:24:01 UTC 2026
+Cpu Load Situation :
+ 09:24:01 up 9 min,  1 user,  load average: 0.00, 0.04, 0.05
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         372         326           2         372         542
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:25:01 UTC 2026
+Cpu Load Situation :
+ 09:25:01 up 10 min,  1 user,  load average: 0.00, 0.03, 0.04
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         372         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:26:01 UTC 2026
+Cpu Load Situation :
+ 09:26:01 up 11 min,  1 user,  load average: 0.00, 0.02, 0.04
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         372         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:27:01 UTC 2026
+Cpu Load Situation :
+ 09:27:01 up 12 min,  1 user,  load average: 0.00, 0.02, 0.03
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         372         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:28:01 UTC 2026
+Cpu Load Situation :
+ 09:28:01 up 13 min,  1 user,  load average: 0.00, 0.01, 0.02
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         372         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:29:01 UTC 2026
+Cpu Load Situation :
+ 09:29:01 up 14 min,  1 user,  load average: 0.00, 0.01, 0.02
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:30:01 UTC 2026
+Cpu Load Situation :
+ 09:30:01 up 15 min,  1 user,  load average: 0.00, 0.00, 0.01
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         373         550
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:31:01 UTC 2026
+Cpu Load Situation :
+ 09:31:01 up 16 min,  1 user,  load average: 0.00, 0.00, 0.01
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         373         550
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:32:01 UTC 2026
+Cpu Load Situation :
+ 09:32:01 up 17 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         373         550
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:33:01 UTC 2026
+Cpu Load Situation :
+ 09:33:01 up 18 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         334           2         373         550
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:34:01 UTC 2026
+Cpu Load Situation :
+ 09:34:01 up 19 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         363         334           2         373         550
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:35:01 UTC 2026
+Cpu Load Situation :
+ 09:35:01 up 20 min,  1 user,  load average: 0.05, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:36:01 UTC 2026
+Cpu Load Situation :
+ 09:36:01 up 21 min,  1 user,  load average: 0.02, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:37:01 UTC 2026
+Cpu Load Situation :
+ 09:37:01 up 22 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:38:01 UTC 2026
+Cpu Load Situation :
+ 09:38:01 up 23 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:39:01 UTC 2026
+Cpu Load Situation :
+ 09:39:01 up 24 min,  1 user,  load average: 0.04, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:40:01 UTC 2026
+Cpu Load Situation :
+ 09:40:01 up 25 min,  1 user,  load average: 0.01, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:41:01 UTC 2026
+Cpu Load Situation :
+ 09:41:01 up 26 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:42:01 UTC 2026
+Cpu Load Situation :
+ 09:42:01 up 27 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:43:01 UTC 2026
+Cpu Load Situation :
+ 09:43:01 up 28 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:44:01 UTC 2026
+Cpu Load Situation :
+ 09:44:01 up 29 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:45:01 UTC 2026
+Cpu Load Situation :
+ 09:45:01 up 30 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:46:01 UTC 2026
+Cpu Load Situation :
+ 09:46:01 up 31 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:47:01 UTC 2026
+Cpu Load Situation :
+ 09:47:01 up 32 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:48:01 UTC 2026
+Cpu Load Situation :
+ 09:48:01 up 33 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:49:01 UTC 2026
+Cpu Load Situation :
+ 09:49:01 up 34 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:50:02 UTC 2026
+Cpu Load Situation :
+ 09:50:02 up 35 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:51:01 UTC 2026
+Cpu Load Situation :
+ 09:51:01 up 36 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         333           2         373         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:52:01 UTC 2026
+Cpu Load Situation :
+ 09:52:01 up 37 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         357         340           2         374         557
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:53:01 UTC 2026
+Cpu Load Situation :
+ 09:53:01 up 38 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         342         355           2         374         571
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:54:01 UTC 2026
+Cpu Load Situation :
+ 09:54:01 up 39 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         331         366           2         374         582
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:55:01 UTC 2026
+Cpu Load Situation :
+ 09:55:01 up 40 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         330         367           2         374         583
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:56:01 UTC 2026
+Cpu Load Situation :
+ 09:56:01 up 41 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         325         372           2         374         588
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:57:01 UTC 2026
+Cpu Load Situation :
+ 09:57:01 up 42 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         326         370           2         374         587
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:58:01 UTC 2026
+Cpu Load Situation :
+ 09:58:01 up 43 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         324         373           2         374         589
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Mon Feb 23 09:59:01 UTC 2026
+Cpu Load Situation :
+ 09:59:01 up 44 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         325         372           2         374         588
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:47:03 UTC 2026
+Cpu Load Situation :
+ 09:47:03 up 0 min,  0 user,  load average: 0.07, 0.02, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         347         471           2         251         566
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  860K  183M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+SSH Service status cheker :
+ssh service is not running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:48:01 UTC 2026
+Cpu Load Situation :
+ 09:48:01 up 1 min,  1 user,  load average: 0.02, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         367         366           2         337         547
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:49:01 UTC 2026
+Cpu Load Situation :
+ 09:49:01 up 2 min,  1 user,  load average: 0.01, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         367         366           2         337         547
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:50:01 UTC 2026
+Cpu Load Situation :
+ 09:50:01 up 3 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         366         366           2         337         547
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:51:01 UTC 2026
+Cpu Load Situation :
+ 09:51:01 up 4 min,  1 user,  load average: 0.00, 0.00, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         365         368           2         337         548
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.3G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:52:01 UTC 2026
+Cpu Load Situation :
+ 09:52:01 up 5 min,  1 user,  load average: 0.24, 0.05, 0.02
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         346         232           2         494         568
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:53:01 UTC 2026
+Cpu Load Situation :
+ 09:53:01 up 6 min,  1 user,  load average: 0.12, 0.05, 0.02
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         364         239           2         469         549
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:54:01 UTC 2026
+Cpu Load Situation :
+ 09:54:01 up 7 min,  1 user,  load average: 0.04, 0.04, 0.01
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         358         245           2         469         555
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:55:01 UTC 2026
+Cpu Load Situation :
+ 09:55:01 up 8 min,  1 user,  load average: 0.01, 0.03, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         387         214           2         472         527
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:56:01 UTC 2026
+Cpu Load Situation :
+ 09:56:01 up 9 min,  1 user,  load average: 0.00, 0.02, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         384         216           2         472         529
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:57:01 UTC 2026
+Cpu Load Situation :
+ 09:57:01 up 10 min,  1 user,  load average: 0.00, 0.02, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         383         217           2         472         530
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  880K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:58:01 UTC 2026
+Cpu Load Situation :
+ 09:58:01 up 11 min,  1 user,  load average: 0.00, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         368         232           2         472         546
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .
+------------------------------
+   System Health Situation   
+------------------------------
+Date & Time :
+Wed Feb 25 09:59:01 UTC 2026
+Cpu Load Situation :
+ 09:59:01 up 12 min,  1 user,  load average: 0.00, 0.01, 0.00
+Memory Usage :
+               total        used        free      shared  buff/cache   available
+Mem:             914         368         232           2         472         545
+Swap:              0           0           0
+Disk Usage :
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        8.7G  2.4G  6.4G  27% /
+tmpfs            458M     0  458M   0% /dev/shm
+tmpfs            183M  876K  182M   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128K  3.8K  120K   4% /sys/firmware/efi/efivars
+/dev/nvme0n1p16  881M   89M  730M  11% /boot
+/dev/nvme0n1p15  105M  6.2M   99M   6% /boot/efi
+tmpfs             92M   12K   92M   1% /run/user/1000
+SSH Service status cheker :
+SSH Service is running .
+Thanks For Checking my Health .

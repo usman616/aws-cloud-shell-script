@@ -1,0 +1,10 @@
+2025-10-01 10:01:22 INFO App started successfully
+2025-10-01 10:01:25 DEBUG Loading configuration files
+2025-10-01 10:01:30 WARN Disk usage at 75%
+2025-10-01 10:01:45 INFO User login successful
+2025-10-01 10:02:01 ERROR Database connection failed
+2025-10-01 10:02:10 INFO Retrying database connection
+2025-10-01 10:02:20 ERROR Database connection failed
+2025-10-01 10:02:35 WARN Memory usage high
+2025-10-01 10:02:50 DEBUG Cache initialized
+2025-10-01 10:03:05 INFO Application running
